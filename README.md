@@ -23,7 +23,7 @@
 
 ## 👨‍💻 About me
 
-I'm an **Agentic AI Engineer** with 2+ years shipping production software, focused on LLM-powered agents that **plan, call tools, and execute multi-step workflows autonomously** — with the guardrails, evals, and human-in-the-loop controls that make them safe to put in front of real users.
+I'm an **Agentic AI Engineer** with 4+ years shipping production software, focused on LLM-powered agents that **plan, call tools, and execute multi-step workflows autonomously** — with the guardrails, evals, and human-in-the-loop controls that make them safe to put in front of real users.
 
 - 🤖 Built production agents as an **AI/ML Engineer & Full-Stack Developer @ [AIKoders](https://aikoders.tech)** — agentic systems for hospitality, logistics, and marketing clients.
 - 🧬 **Bioinformatics Software Engineer @ CIGB** (freelance) — scoring algorithms for Dengue–LRP1 protein interactions.
