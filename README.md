@@ -7,15 +7,13 @@
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/Montréal,_QC-relocating_Aug_2026-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Montréal, QC — relocating August 2026" />
-  <img src="https://img.shields.io/badge/Open_Work_Permit-eligible-2EA043?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open work permit — eligible" />
   <img src="https://img.shields.io/badge/Open_to-AI_/_ML_Engineer_roles-8957E6?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to AI and ML Engineer roles" />
 </p>
 
 <p>
   <a href="https://erick0330.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=firefoxbrowser&logoColor=58A6FF" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/abdiel-rodr%C3%ADguez-lara/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPgo=" alt="LinkedIn" /></a>
-  <a href="mailto:abdielr10330@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:abdielrl0330@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://t.me/GodKiller_Gray030730"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
@@ -27,11 +25,10 @@
 
 I'm an **Agentic AI Engineer** with 2+ years shipping production software, focused on LLM-powered agents that **plan, call tools, and execute multi-step workflows autonomously** — with the guardrails, evals, and human-in-the-loop controls that make them safe to put in front of real users.
 
-- 🤖 **AI Engineer & Full-Stack Developer @ [AIKoders](https://aikoders.tech)** — agentic systems for hospitality, logistics, and marketing clients.
+- 🤖 Built production agents as an **AI/ML Engineer & Full-Stack Developer @ [AIKoders](https://aikoders.tech)** — agentic systems for hospitality, logistics, and marketing clients.
 - 🧬 **Bioinformatics Software Engineer @ CIGB** (freelance) — scoring algorithms for Dengue–LRP1 protein interactions.
-- 🎓 **B.Sc. Software Engineering @ CUJAE**, graduating **Jun 2026**. Thesis: **MARFL**, a robust multi-aggregation operator for federated learning.
+- 🎓 Graduated from **CUJAE** in **June 2026** with a degree in Computer Engineering. Thesis: **MARFL**, a robust multi-aggregation operator for federated learning.
 - 🧠 Deep interest in **agent orchestration**, **RAG retrieval quality**, **LLM observability**, and **adversarial / robust ML**.
-- 🌍 Relocating to **Montréal, QC in August 2026** on an open work permit — actively interviewing.
 - 🤝 Open to collaborations on **AI agents**, **MCP tooling**, and **open-source AI infrastructure**.
 
 ---
@@ -48,7 +45,7 @@ Numbers from production systems and benchmarked research, not side projects.
 | **−26%** token spend · p95 latency **11s → 7s** | LangSmith tracing on cost/latency/task-success, then retrieval + model-routing iteration · *AIKoders* |
 | **52% → 87%** answer accuracy (**+35 pp**, 500-question benchmark) | Chunking + embedding redesign with enforced structured outputs · *Guajiritos* |
 | **$0.045 → $0.036** cost per query (**−20%**) | Offline eval harness driving retrieval and model-routing changes · *Guajiritos* |
-| **87%** accuracy under model poisoning, where the best single-operator baseline fell to **61%** | **MARFL** — 5 aggregators × 6 attacks, controlled protocol · *Undergraduate thesis* |
+| **87%** accuracy under model poisoning on held-out MNIST data | **MARFL** — 5 aggregators × 6 attacks, controlled protocol · *Undergraduate thesis* |
 
 ---
 
@@ -121,6 +118,12 @@ Numbers from production systems and benchmarked research, not side projects.
 
 ## 🔭 Featured work
 
+### MarketMind — Multi-agent market analysis
+
+I built a bilingual educational app where a technical analyst and two researchers examine the bull and bear cases in parallel. A LangGraph synthesizer streams their findings to the interface. The FastAPI backend retries short rate limits and switches models when a daily quota runs out.
+
+[Live demo](https://lnkd.in/ezxg-Kgx) · [Source repository 1](https://lnkd.in/eec8vF3p) · [Source repository 2](https://lnkd.in/e2dkCFJn)
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -131,7 +134,7 @@ Numbers from production systems and benchmarked research, not side projects.
 
 Undergraduate thesis. A multi-aggregation operator that defends federated training against **model-poisoning attacks**, composing robust aggregators along a **temporal axis** (Multi-Krum → phase transition at round 13) and a **spatial axis** (Krum-exclude → Trimmed Mean pipeline).
 
-Benchmarked against **5 aggregators** under **6 attacks** — sustains **87%** accuracy where the strongest single-operator baseline drops to **61%**.
+Benchmarked against **5 aggregators** under **6 attacks** — sustains **87%** accuracy on held-out MNIST data.
 
 `PyTorch` · `FLEX/FLEXClash` · `Adversarial ML` · `DOE`
 
@@ -228,7 +231,9 @@ Assessment platform for **ETECSA** that scores companies across dimensions, pers
 
 <br />
 
-**🤖 AI Engineer & Full-Stack Developer — [AIKoders](https://aikoders.tech)** · *Feb 2026 – Present · Full-time*
+**🤖 AI Engineer & Full-Stack Developer — [AIKoders](https://aikoders.tech)** · *Feb 2026 – Dec 2026 · Full-time*
+> Built **EasyPosting**, which checks paid-plan access before enhancing photos with Cloudinary, writes captions from client context, and publishes to Instagram and Facebook.
+>
 > Agentic systems for hospitality, logistics, and marketing clients. Built the three-agent bug-triage → PR pipeline (**90%** merge rate), shipped **Guest Concierge** (**−54%** owner-handled messages), deployed **EasyCargo** voice + WhatsApp agents (**72%** auto-resolution), and owned the LangSmith observability layer that cut token spend **26%** and p95 latency from **11s to 7s**.
 > `Python` `TypeScript` `FastAPI` `Next.js` `Claude API` `LangSmith` `n8n` `Vapi` `pgvector` `Docker`
 
@@ -279,8 +284,15 @@ Assessment platform for **ETECSA** that scores companies across dimensions, pers
 
 ## 🎓 Education & certifications
 
-**B.Sc. Software Engineering** — Ciudad Universitaria José Antonio Echeverría (**CUJAE**) · *Feb 2023 – Jun 2026*
+**Ingeniero Informático (Computer Engineer)** — Ciudad Universitaria José Antonio Echeverría (**CUJAE**) · *Feb 2023 – Jun 2026*
+**GPA 4.30/5.00** · First place in the CUJAE first-year programming contest and second place in the Faculty of Computer Engineering programming contest.
+
 Thesis: *MARFL — A Robust Multi-Aggregation Operator for Federated Learning*
+
+**Teaching and supervision**
+
+- As an undergraduate teaching assistant at CUJAE, I led labs and exercise classes in Introduction to Programming and Object-Oriented Design and Programming, and helped assess student work.
+- I supervise a 2026–2027 undergraduate thesis on a web-based botanical forensic record system at the MININT university branch “Comandante Luis Artemio Carbó Ricardo.”
 
 | Certification | Focus |
 |:--|:--|
@@ -296,9 +308,9 @@ Thesis: *MARFL — A Robust Multi-Aggregation Operator for Federated Learning*
 
 ### 💬 Let's build something
 
-I'm relocating to **Montréal in August 2026** and open to **Agentic AI / ML Engineer** roles.
+I'm open to **Agentic AI / ML Engineer** roles.
 
-<a href="mailto:abdielr10330@gmail.com"><img src="https://img.shields.io/badge/abdielr10330@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email abdielr10330@gmail.com" /></a>
+<a href="mailto:abdielrl0330@gmail.com"><img src="https://img.shields.io/badge/abdielrl0330@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email abdielrl0330@gmail.com" /></a>
 <a href="https://www.linkedin.com/in/abdiel-rodr%C3%ADguez-lara/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPgo=" alt="Connect on LinkedIn" /></a>
 <a href="https://erick0330.github.io"><img src="https://img.shields.io/badge/See_the_portfolio-0D1117?style=for-the-badge&logo=firefoxbrowser&logoColor=58A6FF" alt="See the portfolio" /></a>
 
