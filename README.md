@@ -118,6 +118,12 @@ Numbers from production systems and benchmarked research, not side projects.
 
 ## 🔭 Featured work
 
+### Frankfort — Multi-agent facial measurement reports
+
+I built a FastAPI engine that computes 14 facial measurements across eight views. The Next.js interface checks photo quality with MediaPipe before analysis. Repeated landmark annotations let the engine estimate uncertainty and omit unreliable measurements.
+
+Four agents handle visual analysis, explanation, recommendations, and safety review. Frankfort checks the numbers in each generated report against the engine’s values and uses rule-based text if the check fails. The test suite covers both the [FastAPI backend](https://github.com/Erick0330/Frankfort-backend) (210 pytest tests) and the [Next.js frontend](https://github.com/Erick0330/Frankfort-frontend) (274 Vitest tests).
+
 ### MarketMind — Multi-agent market analysis
 
 I built a bilingual educational app where a technical analyst and two researchers examine the bull and bear cases in parallel. A LangGraph synthesizer streams their findings to the interface. The FastAPI backend retries short rate limits and switches models when a daily quota runs out.
